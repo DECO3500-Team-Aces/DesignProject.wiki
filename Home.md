@@ -3,6 +3,9 @@ Welcome to Team Aces Wiki!
 Here's a little introduction to our team and what you will find in this Wiki. 
 
 ### Meet the team
+
+![Cream Minimalist Basic Simlpe Presentation (2300 × 1080 px) (2300 × 600 px)](https://user-images.githubusercontent.com/111937345/189464219-9053ffd6-f301-42c6-bfb1-de2e760eea3e.png)
+
 **Gabriela Lopez (Team Leader) | User Experience, Design** <br>Gabriela (Gabi) is a fifth year student studying a dual degree of Business and Information Technology and aspires to work in the field of data and business analytics. Leveraging experience from both UI/UX designing and website development, Gabriela has acquired proficiency in a myriad of digital software and tangible processes and platforms, which include but are not limited to; front-end website design and development, Figma, Adobe creative cloud suite, SQL, PowerBI, RapidMiner, and the ETL process. Gabi is excited to work alongside her team and is willing to develop core skills in coding including both front-end development, JavaScript and PHP. 
 
 ***
