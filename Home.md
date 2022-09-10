@@ -18,13 +18,14 @@ Here's a little introduction to our team and what you will find in this Wiki.
 
 ***
 
-**Asma Alzahrani | Front-End Development** <br>My name is Asma, and I am a master's student in Computer Science. While studying at The University of Queensland, I have developed different front-end and web development skills, including HTML, CSS, JavaScript, PHP and Python. Moreover, In terms of database management, I have learned SQL. In addition, I have some knowledge in Artificial intelligence, Machine learning, Deep learning and Data Mining. I will put my best efforts into achieving the aims of this project, and I'm happy to help my team members and share my experiences and skills with the team.
-***
-
 **Lung-Yu Lin | Front-End & Back-End Development** <br>My name is Lung-Yu, I am a third year student studying information technology and majoring in software design at UQ. In the past two years of studies, I developed several skills which I can apply in this class and help with the team project. For the programming languages, I have experienced on writing four front end languages: HTML; CSS; JavaScript; and jQuery and four back end programming languages: PHP; Python; Java; and C. Besides, I have built database using SQL before so if this team project needs such skillset, I am happy to contribute my knowledge to the program. 
 ***
 
 **Laura Johnston | UX Design, Front-End Development** <br>My name is Laura, and I am a fourth-year student studying a Bachelor of Information Technology / Arts at UQ, majoring in User Experience Design, Film & Television Studies and Music Technology. During my studies, I have developed my skills in user research, front-end and website development, with experience in HTML, CSS, JavaScript, Python, Java and C#. Alongside these skills, I have developed my design skills with proficiency in the Adobe Suite. Through my Arts majors I also can provide unique skills in film and music, hopefully providing us with an opportunity for more creative expression in our project. During this project, I aim to further develop my confidence and proficiency in different coding languages and furthering my design skills.
+***
+
+**Asma Alzahrani | Front-End Development** <br>My name is Asma, and I am a master's student in Computer Science. While studying at The University of Queensland, I have developed different front-end and web development skills, including HTML, CSS, JavaScript, PHP and Python. Moreover, In terms of database management, I have learned SQL. In addition, I have some knowledge in Artificial intelligence, Machine learning, Deep learning and Data Mining. I will put my best efforts into achieving the aims of this project, and I'm happy to help my team members and share my experiences and skills with the team.
+
 
 ### Contents of this Wiki
 Concept and Design Process <br>Sprint 1 <br>Sprint 2 <br>Sprint 3 
