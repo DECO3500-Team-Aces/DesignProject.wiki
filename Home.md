@@ -27,5 +27,5 @@ Here's a little introduction to our team and what you will find in this Wiki.
 **Asma Alzahrani | Front-End Development** <br>My name is Asma, and I am a master's student in Computer Science. While studying at The University of Queensland, I have developed different front-end and web development skills, including HTML, CSS, JavaScript, PHP and Python. Moreover, In terms of database management, I have learned SQL. In addition, I have some knowledge in Artificial intelligence, Machine learning, Deep learning and Data Mining. I will put my best efforts into achieving the aims of this project, and I'm happy to help my team members and share my experiences and skills with the team.
 
 
-### Contents of this Wiki
+## Contents of this Wiki
 [Design Process and Framework](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Design-Process)<br>Sprint 1 <br>Sprint 2 <br>Sprint 3 
