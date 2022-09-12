@@ -2,7 +2,7 @@ Welcome to Team Aces Wiki!
 
 Here's a little introduction to our team and what you will find in this Wiki. 
 
-### Meet the team
+## Meet the team
 
 ![Cream Minimalist Basic Simlpe Presentation (2300 × 1080 px) (2300 × 600 px)](https://user-images.githubusercontent.com/111937345/189464219-9053ffd6-f301-42c6-bfb1-de2e760eea3e.png)
 
