@@ -28,4 +28,4 @@ Here's a little introduction to our team and what you will find in this Wiki.
 
 
 ## Contents of this Wiki
-[Design Process and Framework](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Design-Process)<br>Sprint 1 <br>Sprint 2 <br>Sprint 3 
+[Design Process and Framework](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Design-Process)<br>[Sprint 1](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Week-5-to-7---Overview) <br>Sprint 2 <br>Sprint 3 
