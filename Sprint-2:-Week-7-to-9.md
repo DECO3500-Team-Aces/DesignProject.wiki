@@ -16,9 +16,12 @@ This workshop involved the team exploring the applicability of social design pat
 ### Workshop 2: Miro board activity 
 This Miro board activity involved applying and implementing concepts of 'social' and 'mobile' technology to the proposed concept (_Wiser_). See exerpts of the miro board activity below. 
 
-### Studio during Week 7-9 
+### Studios
 During week 8 studio, the team 
 
-### Insights from Research
+### User Discovery Methods 
+<img width="466" alt="Screen Shot 2022-09-14 at 6 58 15 am" src="https://user-images.githubusercontent.com/111937345/190007867-17e15bb5-8b6b-4262-b532-9177b97b6d0f.png">
+
+### User Discovery & Research Insights
 
 ### Refinement of concept
