@@ -4,3 +4,5 @@ After deciding on the aim, the group then leveraged existing solutions and relat
 
 ### Application to the framework
 Insert what we worked on and how it relates to the stages of the frameworks we are using. 
+
+### Insights from Research
