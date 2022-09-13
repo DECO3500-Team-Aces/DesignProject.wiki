@@ -1,6 +1,6 @@
 During Sprint 2, the team deep-dived into the social and mobile issues that are prevalent within educational tools for primary students. From there, these social issues where linked to social and mobile concepts, ensuring that the concept is focused and woven around the core principles of social and mobile computing rather than focusing on semantic issues within the educational landscape. This sprint was focused on finalising the motivations, aims and outcomes of the conceptual design. Workshops were conducted online with the team to further develop the social and mobile design patterns and their application to the concept. The latter part of the sprint focused on building 'the experience' including analsying the tools, resources and individual nodes that the experience will be comprised of. 
 
-**Application to the framework**
+**Application to the framework**<br>
 Insert what we worked on and how it relates to the stages of the frameworks we are using. 
 
 ## Workshop 1: Social Design Pattern Exploration 
