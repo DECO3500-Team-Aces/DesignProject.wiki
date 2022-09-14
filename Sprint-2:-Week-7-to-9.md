@@ -26,3 +26,6 @@ During week 8 studio, the team
 ### User Discovery & Research Insights
 
 ### Refinement of concept
+Based on research from both user discovery efforts and online information gathering, the concept must consider the pressures and anxiety related to student's being put on the spot and selected to share their screen. In saying this, research suggested that learning outcomes do increase when students are able to menaingfully contribute to a set goal and are able to collaborate and learn from each other. 
+
+These implications and research has guided our concept development and thus, we have decided to incorporate elements of a broadcasting model without having to focus on a single student and rather showing the collective progress (or sharing of multiple screens at a given time) to allow students to moderate their progress as well as the teavher having inisght into the class' progress.
