@@ -5,7 +5,6 @@ Using the _Designing for Location Dependence framework_, the focus was on prepar
 
 <img width="1393" alt="Screen Shot 2022-09-14 at 6 44 04 am" src="https://user-images.githubusercontent.com/111937345/190005633-8238e6bd-1ccb-4ae2-9849-63473459a404.png">
 
-
 ### Workshop 1: Social Design Pattern Exploration 
 This workshop involved the team exploring the applicability of social design patterns to the concept and domain context and the feasibility in the educational context it is designed for. <br>
 
@@ -15,6 +14,8 @@ This workshop involved the team exploring the applicability of social design pat
 
 ### Workshop 2: Miro board activity 
 This Miro board activity involved applying and implementing concepts of 'social' and 'mobile' technology to the proposed concept (_Wiser_). See exerpts of the miro board activity below. 
+
+<img width="989" alt="Screen Shot 2022-09-14 at 10 56 29 am" src="https://user-images.githubusercontent.com/111937345/190035057-9027524f-761e-4037-ba76-c0a794115584.png">
 
 ### Studios
 During week 8 studio, the team 
