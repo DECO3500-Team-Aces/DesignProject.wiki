@@ -5,6 +5,10 @@ Using the _Designing for Location Dependence framework_, the focus was on prepar
 
 <img width="1393" alt="Screen Shot 2022-09-14 at 6 44 04 am" src="https://user-images.githubusercontent.com/111937345/190005633-8238e6bd-1ccb-4ae2-9849-63473459a404.png">
 
+### Week 7/8 Plan
+### Week 9 Plan 
+### Mid-semester break plan
+
 ### Workshop 1: Social Design Pattern Exploration 
 This workshop involved the team exploring the applicability of social design patterns to the concept and domain context and the feasibility in the educational context it is designed for. <br>
 
