@@ -1,6 +1,45 @@
+Description of work completed during these weeks 
+
 ### Application to framework
 
 ### Week-on-week plan + studio session
+During Studio in week 9, the team focused on further building the low fidelity prototype and constructed a plan for the mid-semester break for team members to follow. Due to the public holiday on Thursday 22nd September, the second studio session was void and as such the team attended regular weekly meetings to ensure all members were on track with their progress. 
+
+**Mid-semester Break**<br>
+These are the priorities for the mid-semester break:
+* Medium-high fidelity prototype (Kyle)
+* Co-design workshop design (Laura, Gabi) 
+* Co-design workshop execution (Laura, Gabi, Kyle)
+* Github documentation (Gabi)
+* Research: existing code that we could leverage, including the integration of speech-to-text APIs (Lung-yu, Niko)
+
+Coding requirements:
+* Building of the backend code (Lung-yu)
+* Build 1. login for teachers/parents and 2. Login for students (Lung-yu, Niko, Asma)
+* Build main screen when logged into the platform (Lung-yu, Niko, Asma)
+* Build story creating interface with all elements including text insert tool, text colour selector, background color picker, voice recorder, image uploader, image library, eraser, undo and redo functions (Lung-yu, Niko, Asma)
+
+**Week 10**<br>
+These are the priorities for Week 10:
+* Medium-high fidelity prototype (Gabi, Kyle)
+* Co-design workshop results documentation including summary of insights(Gabi, Laura)
+* Github documentation (Gabi, Kyle)
+
+Technical discovery requirements:
+* Build story creating interface with all elements including text insert tool, text colour selector, background color picker, voice recorder, image uploader, image library, eraser, undo and redo functions (Lung-yu, Niko, Asma)
+* Library of completed books interface screen
+* Select completed book and play from start to finish 
+* Tranistion of pages in completed book
+
+**Week 11**<br>
+The priorities for Week 11 will be preparation for the final exhibit: 
+
+* Poster for final exhbit 
+* Table setting, brochures 
+* Website 
+* Kickstarter video
+* Github documentation finalised (Gabi, Kyle)
+* Code cleaned up (Lung-yu, Asma, Niko)
 
 ### User discovery methods
 
