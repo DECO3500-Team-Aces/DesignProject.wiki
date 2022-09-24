@@ -1,6 +1,6 @@
 ### Application to framework
 
-### Week-on-week plan
+### Week-on-week plan + studio session
 
 ### User discovery methods
 
