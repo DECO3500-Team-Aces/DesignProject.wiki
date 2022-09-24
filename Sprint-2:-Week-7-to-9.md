@@ -5,9 +5,10 @@ Using the _Designing for Location Dependence framework_, the focus was on prepar
 
 <img width="1393" alt="Screen Shot 2022-09-14 at 6 44 04 am" src="https://user-images.githubusercontent.com/111937345/190005633-8238e6bd-1ccb-4ae2-9849-63473459a404.png">
 
-### Week-on-week plan
+### Week-on-week plan + studios
 Week 7-8 <br>
 Week 9 <br>
+During week 8 studio, the team <br>
 
 ### Workshop 1: Social Design Pattern Exploration 
 This workshop involved the team exploring the applicability of social design patterns to the concept and domain context and the feasibility in the educational context it is designed for. <br>
@@ -21,13 +22,11 @@ This Miro board activity involved applying and implementing concepts of 'social'
 
 <img width="989" alt="Screen Shot 2022-09-14 at 10 56 29 am" src="https://user-images.githubusercontent.com/111937345/190035057-9027524f-761e-4037-ba76-c0a794115584.png">
 
-### Studios
-During week 8 studio, the team 
-
 ### User Discovery Methods 
 <img width="466" alt="Screen Shot 2022-09-14 at 6 58 15 am" src="https://user-images.githubusercontent.com/111937345/190007867-17e15bb5-8b6b-4262-b532-9177b97b6d0f.png">
 
 ### User Discovery & Research Insights
+
 
 ### Refinement of concept
 Based on research from both user discovery efforts and online information gathering, the concept must consider the pressures and anxiety related to student's being put on the spot and selected to share their screen. In saying this, research suggested that learning outcomes do increase when students are able to menaingfully contribute to a set goal and are able to collaborate and learn from each other. 
