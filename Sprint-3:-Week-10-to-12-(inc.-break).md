@@ -7,7 +7,7 @@ During Studio in week 9, the team focused on further building the low fidelity p
 
 **Mid-semester Break**<br>
 These are the priorities for the mid-semester break:
-* Medium-high fidelity prototype (Kyle)
+* Medium-high fidelity prototype (Kyle, Gabi)
 * Co-design workshop design (Laura, Gabi) 
 * Co-design workshop execution (Laura, Gabi, Kyle)
 * Github documentation (Gabi)
@@ -15,9 +15,9 @@ These are the priorities for the mid-semester break:
 
 Coding requirements:
 * Building of the backend code (Lung-yu)
-* Build 1. login for teachers/parents and 2. Login for students (Lung-yu, Niko, Asma)
-* Build main screen when logged into the platform (Lung-yu, Niko, Asma)
-* Build story creating interface with all elements including text insert tool, text colour selector, background color picker, voice recorder, image uploader, image library, eraser, undo and redo functions (Lung-yu, Niko, Asma)
+* Chosen story: The Very Hungry Caterpillar
+* Build story creating interface with all elements including draw tool, text colour selector, background color picker, voice recorder, image library loaded, undo and redo functions (Lung-yu, Niko, Asma)
+* Broadcasting of screens/devices connected (Lung-yu, Niko, Asma)
 
 **Week 10**<br>
 These are the priorities for Week 10:
