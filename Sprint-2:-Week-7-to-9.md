@@ -1,7 +1,7 @@
 During Sprint 2, the team deep-dived into the social and mobile issues that are prevalent within educational tools for primary students. From there, these social issues where linked to social and mobile concepts, ensuring that the concept is focused and woven around the core principles of social and mobile computing rather than focusing on semantic issues within the educational landscape. This sprint was focused on finalising the motivations, aims and outcomes of the conceptual design. Workshops were conducted online with the team to further develop the social and mobile design patterns and their application to the concept. The latter part of the sprint focused on building 'the experience' including analsying the tools, resources and individual nodes that the experience will be comprised of. In addition, during Week 8 studio classes, the team presented it's progress to the DECO3500 teaching team and recieved feedback which has been applied to the conceptual refinement in preparation for the next sprint (Sprint 3). 
 
 ### Application to framework
-Using the _Designing for Location Dependence framework_, the focus was on preparing for prototype design and finalising the foundational aspects of the concept. During Sprint 2 (Week 7 - 9), the team focused on applying lecture feedback and ran online design workshops with the group to further implement social and mobile computing concepts to Wiser. These design concepts facilitated the development of the motivations, aims and outcomes for the team's proposed concept. In addition, by specifying the resources required to implement the concept, the team is able to specifcy the user, physical and technical requirements to successfully build the intended experience of Wiser. In addition, the team deep-dived into the back-end and front end requirements of the concept which will guide the next sprint efforts of designing and implementing a tangible prototype. As part of every design sprint, the team continued efforts towards user discovery research and widened their research beyond first-hand interviews and turned to online sources to deepen the knowledge of current social softwares and to further understand the best way students interact with one another and how this translates to an online space. 
+Using the _Designing for Location Dependence framework_, the focus was on preparing for prototype design and finalising the foundational aspects of the concept. During Sprint 2 (Week 7 - 9), the team focused on applying lecture feedback and ran online design workshops with the group to further implement social and mobile computing concepts to _Wiser_. These design concepts facilitated the development of the motivations, aims and outcomes for the team's proposed concept. In addition, by specifying the resources required to implement the concept, the team is able to specifcy the user, physical and technical requirements to successfully build the intended experience of _Wiser_. In addition, the team deep-dived into the back-end and front end requirements of the concept which will guide the next sprint efforts of designing and implementing a tangible prototype. As part of every design sprint, the team continued efforts towards user discovery research and widened their research beyond first-hand interviews and turned to online sources to deepen the knowledge of current social softwares and to further understand the best way students interact with one another and how this translates to an online space. 
 
 <img width="1393" alt="Screen Shot 2022-09-14 at 6 44 04 am" src="https://user-images.githubusercontent.com/111937345/190005633-8238e6bd-1ccb-4ae2-9849-63473459a404.png">
 
@@ -19,16 +19,15 @@ Week 9 <br>
 * Document feedback and reflection
 * Technical requirement discovery
 
-
 ### Workshop 1: Social Design Pattern Exploration 
-This workshop involved the team exploring the applicability of social design patterns to the concept and domain context and the feasibility in the educational context it is designed for. <br>
+This workshop involved the team exploring the applicability of social design patterns to the concept and domain context and the feasibility in the educational context it is designed for. <br> The focus for this sprint was to connect social and mobile design concepts to the _Wiser_ concept and as such, by exploring the social and mobile design patterns and issues present in the context of literacy education, the team was able to uncover the issues with solitary reading activities in classrooms and at home. The main takeaway of this workshop is that by utilising a broadcasting model, the team can further enhance the level of collaboration and awareness of students working simultanesouly in the classroom. 
 
 <img width="498" alt="Screen Shot 2022-09-13 at 9 16 44 pm" src="https://user-images.githubusercontent.com/111937345/189887629-22da2836-810b-4e8c-bae8-94488e36c60d.png"><br>
 
 <img width="498" alt="Screen Shot 2022-09-13 at 9 17 12 pm" src="https://user-images.githubusercontent.com/111937345/189887699-0a6a1903-a306-43e5-aee3-c10d48546982.png"><br>
 
 ### Workshop 2: Miro board activity 
-This Miro board activity involved applying and implementing concepts of 'social' and 'mobile' technology to the proposed concept (_Wiser_). See exerpts of the miro board activity below. 
+This Miro board activity involved applying and implementing concepts of 'social' and 'mobile' technology to the proposed concept (_Wiser_). See exerpts of the miro board activity below. As part of the development of the 'foundation' design of the concept, the team undertook this workshop to set the motivations, aims and outcomes of the _Wiser_ and provide direction for the future evolution of the design. 
 
 <img width="989" alt="Screen Shot 2022-09-14 at 10 56 29 am" src="https://user-images.githubusercontent.com/111937345/190035057-9027524f-761e-4037-ba76-c0a794115584.png">
 
@@ -36,16 +35,23 @@ This Miro board activity involved applying and implementing concepts of 'social'
 <img width="466" alt="Screen Shot 2022-09-14 at 6 58 15 am" src="https://user-images.githubusercontent.com/111937345/190007867-17e15bb5-8b6b-4262-b532-9177b97b6d0f.png">
 
 ### User Discovery & Research Insights
+The main insights delivered through workshops include: 
+* 
+* 
+* 
+The main takeaway of this workshop is that by utilising a broadcasting model, the team can further enhance the level of collaboration and awareness of students working simultanesouly in the classroom. 
+
 
 ### Conceptual Model
-This initial conceptual model depicts the issues targeted by the concept Wiser, the key stakeholders involved, outcomes of the concept andf the key interacts between stakeholders. 
+This initial conceptual model depicts the issues targeted by the concept _Wiser_, the key stakeholders involved, outcomes of the concept and the key interactions between stakeholders. This conceptual model has been used to guide the development of the low fidelity prototype and the key interactions between stakeholder groups. 
 
 ![Student](https://user-images.githubusercontent.com/111937345/192077847-52d12381-23eb-4fcf-802d-4f65a122583f.png)
 
 ### Technical discovery
-During Week 8 studio class, the team brainstormed the elements, tools, functions, webpages and users of the application to uncover the 'resources' involved with building the Wiser application (see below attached pdf). 
+During Week 8 studio class, the team brainstormed the elements, tools, functions, webpages and users of the application to uncover the 'resources' involved with building the Wiser application (see below image). 
 
-[week-8-studio.pdf](https://github.com/DECO3500-Team-Aces/DesignProject/files/9662862/week-8-studio.pdf)
+![week-8-studio-1](https://user-images.githubusercontent.com/111937345/192884358-2fd439c6-ca92-43e1-98e1-7c4acf490721.png)
+
 
 
 ### Low fidelity prototype
