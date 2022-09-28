@@ -35,11 +35,9 @@ This Miro board activity involved applying and implementing concepts of 'social'
 <img width="466" alt="Screen Shot 2022-09-14 at 6 58 15 am" src="https://user-images.githubusercontent.com/111937345/190007867-17e15bb5-8b6b-4262-b532-9177b97b6d0f.png">
 
 ### User Discovery & Research Insights
-The main insights delivered through workshops include: 
+The main insights delivered through workshops include: <br>
+* By utilising a broadcasting model, the team can further enhance the level of collaboration and awareness of students working simultanesouly in the classroom
 * 
-* 
-* 
-The main takeaway of this workshop is that by utilising a broadcasting model, the team can further enhance the level of collaboration and awareness of students working simultanesouly in the classroom. 
 
 
 ### Conceptual Model
@@ -50,12 +48,12 @@ This initial conceptual model depicts the issues targeted by the concept _Wiser_
 ### Technical discovery
 During Week 8 studio class, the team brainstormed the elements, tools, functions, webpages and users of the application to uncover the 'resources' involved with building the Wiser application (see below image). 
 
-![week-8-studio-1](https://user-images.githubusercontent.com/111937345/192884358-2fd439c6-ca92-43e1-98e1-7c4acf490721.png)
-
-
+![Beige Images Collage Instagram Post (1250 × 800 px)-3](https://user-images.githubusercontent.com/111937345/192900012-5e0ea998-3500-4a6e-a001-d4e83d49c979.png)
 
 ### Low fidelity prototype
-During Week 8 studio class, the team, 
+During the Week 8 studio class, the team built on the previous technical discovery activity to develop a low fidelity prototype that is a culmination of the work produced to develop 'the foundation' of the _Wiser_ concept. The low fidelity prototype process was used to transform the domain research, user discovery and technical discovery research into a tangible concept that can be shared and tested. The aim of the low fidelity prototype was to include just enough detail to communiate and test the core of the concept. Once the team has further tested the core concepts presented in the low fidelity prototype, the team will use these insights to produce higher fidleity prototypes. See image below of initial low-fidelity prototypes. 
+
+![IMG_0683](https://user-images.githubusercontent.com/111937345/192899099-ed94a008-5ad1-455c-a675-85b0b493cec3.JPG)
 
 ### Refinement of concept
 Based on research from both user discovery efforts and online information gathering, the concept must consider the pressures and anxiety related to student's being put on the spot and selected to share their screen. In saying this, research suggested that learning outcomes do increase when students are able to menaingfully contribute to a set goal and are able to collaborate and learn from each other. 
