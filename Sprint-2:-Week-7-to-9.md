@@ -43,9 +43,9 @@ This initial conceptual model depicts the issues targeted by the concept Wiser, 
 ![Student](https://user-images.githubusercontent.com/111937345/192077847-52d12381-23eb-4fcf-802d-4f65a122583f.png)
 
 ### Technical discovery
-During Week 8 studio class, 
-the team brainstormed the 
+During Week 8 studio class, the team brainstormed the elements, tools, functions, webpages and users of the application to uncover the 'resources' involved with building the Wiser application (see below attached pdf). 
 
+[week-8-studio.pdf](https://github.com/DECO3500-Team-Aces/DesignProject/files/9662862/week-8-studio.pdf)
 
 
 ### Low fidelity prototype
