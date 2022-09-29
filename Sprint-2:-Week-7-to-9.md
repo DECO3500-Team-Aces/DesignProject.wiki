@@ -37,8 +37,7 @@ This Miro board activity involved applying and implementing concepts of 'social'
 ### User Discovery & Research Insights
 The main insights delivered through workshops include: <br>
 * By utilising a broadcasting model, the team can further enhance the level of collaboration and awareness of students working simultanesouly in the classroom
-* 
-
+* The motivations, aims and outcomes discovered through the Miro board exercise include exploring creativity, motivation students to learn from one another and leverage each other's knowledge, boost confidence, promote social development through collaboration and improve literacy outcomes for children. 
 
 ### Conceptual Model
 This initial conceptual model depicts the issues targeted by the concept _Wiser_, the key stakeholders involved, outcomes of the concept and the key interactions between stakeholders. This conceptual model has been used to guide the development of the low fidelity prototype and the key interactions between stakeholder groups. 
@@ -46,7 +45,7 @@ This initial conceptual model depicts the issues targeted by the concept _Wiser_
 ![Student](https://user-images.githubusercontent.com/111937345/192077847-52d12381-23eb-4fcf-802d-4f65a122583f.png)
 
 ### Technical discovery
-During Week 8 studio class, the team brainstormed the elements, tools, functions, webpages and users of the application to uncover the 'resources' involved with building the Wiser application (see below image). 
+During Week 8 studio class, the team brainstormed the elements, tools, functions, webpages and users of the application to uncover the 'resources' involved with building the Wiser application (see below image). The resources considered include the participants themselves and their physical environment, the location in which _Wiser_ will be implemented in and the back-end and front-end software development resources required. More specifically, Team Aces explored the infrastructure required to translate the intended experience. 
 
 ![Beige Images Collage Instagram Post (1250 × 800 px)-3](https://user-images.githubusercontent.com/111937345/192900012-5e0ea998-3500-4a6e-a001-d4e83d49c979.png)
 
