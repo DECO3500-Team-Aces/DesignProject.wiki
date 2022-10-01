@@ -46,8 +46,15 @@ The priorities for Week 11 will be preparation for the final exhibit:
 
 ### User discovery methods
 
-**Co-Design Workshops**
-laura write here
+**Co-Design Workshops** <br>
+To gain further insights as to how different stakeholders and users expect to interact with Wiser, we decided to conduct co-design workshops with stakeholders - parents and teachers. The main aims of the workshops were to collect further insights, determine how stakeholders expect the system to function, create unique designs, and gain unique perspectives of how stakeholders perceive the conceptual model. We chose to conduct these co-design workshops with Primary School parents and teachers as our main stakeholders. From these workshops, we would be able to incorporate more of our stakeholder perspectives into the final prototype designs to better benefit the product and final end users, the children. <br>
+The main structure of our workshop was planned as follows: <br>
+1. First introduce the participant to the purpose of the workshop. What we are expecting from the participants and clarifying any concerns they might have before beginning the workshop. During this stage, it was also important to be transparent with the participant, this workshop is for a university design project and all results and designs from these workshops will be analysed and possibly implemented in the final prototype design of the system - there is a possibility that their ideas end up in the final design). At this stage, it was also vital to remind the participants that they are free to opt-out at any point or chose to not participate in certain aspects.
+2. Explain the current conceptual model. The problem domain, the aims of the system etc.
+3. Brainstorm: What features would they expect from the system? (assistance is allowed if participants are struggling)
+4. Sketching: Based on those features brainstormed, how would the system look and function?
+5. Storyboarding: How would a student/teacher/parent interact with their design?
+6. Final Discussion/Evaluation: Discuss any issues, questions, or ideas.
 
 ### User discovery research and insights
 
