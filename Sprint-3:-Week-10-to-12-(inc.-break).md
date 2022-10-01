@@ -46,6 +46,9 @@ The priorities for Week 11 will be preparation for the final exhibit:
 
 ### User discovery methods
 
+**Co-Design Workshops**
+laura write here
+
 ### User discovery research and insights
 
 ### Technical discovery and implementation
