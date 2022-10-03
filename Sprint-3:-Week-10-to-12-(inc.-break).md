@@ -1,4 +1,3 @@
-Description of work completed during these weeks 
 The focus for sprint 3 was to build and test our conceptual model and develop the system in terms of the social and mobile aspects and features of the design. To do so, the team focused on building two medium to high fidelity prototypes that used both simulated and functional features to present our key concepts for _Wiser_. Alongside building these prototypes, we determined that it was necessary to conduct a co-design workshop with stakeholders (parents and teachers) to collect further insights into how users will interact with the system and gain unique perspectives from stakeholders.
 
 As the final sprint before the final exhibition of the product, this sprint was vital in determining the final outcomes of the project. Therefore, the heavy focus on prototype development and refinement based on user feedback was a key aspect to assist in creating a successful product for our exhibition.
