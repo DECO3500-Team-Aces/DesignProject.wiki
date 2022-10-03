@@ -3,6 +3,13 @@ The focus for sprint 3 was to build and test our conceptual model and develop th
 As the final sprint before the final exhibition of the product, this sprint was vital in determining the final outcomes of the project. Therefore, the heavy focus on prototype development and refinement based on user feedback was a key aspect to assist in creating a successful product for our exhibition.
 
 ### Application to framework
+Using the _Designing for Location Dependence_ framework and the , the focus was on p
+
+During Sprint 3 (Week 10 - 12), the team focused on 
+
+applying lecture feedback and ran online design workshops with the group to further implement social and mobile computing concepts to Wiser. These design concepts facilitated the development of the motivations, aims and outcomes for the team's proposed concept. In addition, by specifying the resources required to implement the concept, the team is able to specifcy the user, physical and technical requirements to successfully build the intended experience of Wiser. In addition, the team deep-dived into the back-end and front end requirements of the concept which will guide the next sprint efforts of designing and implementing a tangible prototype. As part of every design sprint, the team continued efforts towards user discovery research and widened their research beyond first-hand interviews and turned to online sources to deepen the knowledge of current social softwares and to further understand the best way students interact with one another and how this translates to an online space.
+
+
 
 ### Week-on-week plan + studio session
 During Studio in week 9, the team focused on further building the low fidelity prototype and constructed a plan for the mid-semester break for team members to follow. Due to the public holiday on Thursday 22nd September, the second studio session was void and as such the team attended regular weekly meetings to ensure all members were on track with their progress. 
