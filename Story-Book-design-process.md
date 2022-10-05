@@ -1,1 +1,1 @@
-[Back to website design process](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Wiser-website-design-process)/
+[Back to website design process](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Wiser-website-design-process)
