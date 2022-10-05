@@ -2,6 +2,17 @@ The focus for sprint 3 was to build and test our conceptual model and develop th
 
 As the final sprint before the final exhibition of the product, this sprint was vital in determining the final outcomes of the project. Therefore, the heavy focus on prototype development and refinement based on user feedback was a key aspect to assist in creating a successful product for our exhibition.
 
+* Poster and exhibit visuals (brochure, logo, team and Wiser slogan screen visual for whiteboard) 
+* Document the design process 
+* Last set of user evaulation and application to the design 
+* XD prototype high fidelity + proof of concept functional prototype finalised 
+* Script for presentation exhbit 
+* Final concept refinement 
+
+Concept refinement
+
+* Automatically saving to whiteboard 
+
 ### Application to framework
 Using the _Designing for Location Dependence_ framework and the , the focus was on p
 
@@ -67,5 +78,8 @@ The main structure of our workshop was planned as follows: <br>
 ### Technical discovery and implementation
 
 ### Concept refinement
+
+### Challenges 
+No server 
 
 
