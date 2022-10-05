@@ -10,7 +10,7 @@ Here's a little introduction to our team and what you will find in this Wiki.
 
 ***
 
-**Haonan Li | User Experience, Design** <br>Haonan Li is a third-year Information Technology student studying Enterprise Information Systems. During his study at UQ, he has mastered front-end web design related technologies such as Adobe creative cloud platforms and PHP environment construction and application. Back-end database management is also included in the skills package, and basic programming logic in Python and Java has been learned. Although not proficient in programming, Haonan can provide meaningful contributions as much as possible. Haonan is willing to do his best to help his teammates accomplish their tasks to reach envisioned collective goals.
+**Haonan Li | User Experience, Design** <br>Haonan (Niko) Li is a third-year Information Technology student studying Enterprise Information Systems. During Niko's study at UQ, he has mastered front-end web design related technologies including the Adobe creative cloud platform and PHP environment construction and application. Niko is also proficient in back-end database management and basic programming logic in Python and Java. Although not proficient in programming, Niko can provide meaningful contributions as much as possible and is willing to do his best to help his teammates accomplish their tasks to reach envisioned goals.
 
 ***
 
