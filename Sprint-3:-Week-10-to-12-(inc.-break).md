@@ -75,11 +75,26 @@ The main structure of our workshop was planned as follows: <br>
 
 ### User discovery research and insights
 
+***
+
 ### Technical discovery and implementation
+**Wiser webite design process** <br>
+* Technical aspects like lagunages that we have used to implment, tools features
+* Screenshots of technical design and functional prototype
+**Storyboard creator feature** <br>
+**Library feature** <br>
+
+***
 
 ### Concept refinement
+Students can start from blank pages and create a new story without a pre-defined storyline. From the teacher's perspective, the teacher has control of the title, story. Students can only choose what pages they work on, and they will discuss the storyline in class before selecting their pages. Fromn the teacher login, they are able to see all the pages that are being worked on and updates of saved work would be on the tevaher page.<br>
+
+Social and mobile computing aspects need to be shown in the functional proof of concept. 
+
+***
 
 ### Challenges 
 No server 
+
 
 
