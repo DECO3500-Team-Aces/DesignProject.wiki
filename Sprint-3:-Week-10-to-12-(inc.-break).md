@@ -81,6 +81,8 @@ The main structure of our workshop was planned as follows: <br>
 5. Storyboarding: How would a student/teacher/parent interact with their design?
 6. Final Discussion/Evaluation: Discuss any issues, questions, or ideas.
 
+***
+
 ### User discovery research and insights
 * 
 
