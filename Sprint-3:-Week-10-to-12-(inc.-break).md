@@ -12,9 +12,20 @@ As the final sprint before the final exhibition of the product, this sprint was 
 ***
 
 ### Application to framework
-Using the _Designing for Location Dependence_ framework and the _Interaction design lifecycle from Preece, Rogers and Sharp_, the focus was on developing the experience itself. More specifically,thge team built the individual nodes of the prototype concept. 
+Using the _Designing for Location Dependence_ framework and the _Interaction design lifecycle from Preece, Rogers and Sharp_, the focus for this sprint was on developing the experience itself. More specifically,the team built the individual nodes of the prototype concept, specified the trajectory of the experience and user flow and used various tools to build the functional prototype. In addition, as part of the preparation for the final exhibit the public face and identity has been developed by ensuring consistency and developing a language for the experience itself. Ensuring this consistency is pivotal in the overall user flow when interacting with _Wiser_. 
+
+Building upon the foundational aspects of the application, the first element of the experience Team Aces focused on was the tools used to build the application. This background research on the tools required was essential to ensuring that the system creation considered the participants, the physical site and the devices accessibile to the users. The team then focused on the trajectory and user flow sequencing through the experience itself. The team utilised a storyboard and co-design workshop to involve users in the design of outcomes and features in the _Wiser_ application. During these workshops, we uncover and build scenarios of how participants might engage with Wiser and build storyboards to articulate a siumulated experience. 
+
+As part of this sprint, individual features (or nodes) of the concept are build to be integrated into one seamless experience. The team was able to work in smaller groups of 2-3 and focus on each fundamental aspect of the experience simultaneously. This helped immensely in the development turnaround for the team.   
 
 <img width="1317" alt="Screen Shot 2022-10-09 at 5 54 14 pm" src="https://user-images.githubusercontent.com/111937345/194744855-62d11fce-793f-4145-b5dc-8bfd17d746ed.png">
+
+***
+
+### Challenges 
+One of the main challenges encountered within this sprint was the 
+
+Building functional simulatenously with a high fidelity non-functional prototype
 
 ***
 
@@ -60,9 +71,10 @@ The priorities for Week 11 will be preparation for the final exhibit:
 ### User discovery methods
 
 **Co-Design Workshops** <br>
-To gain further insights as to how different stakeholders and users expect to interact with Wiser, we decided to conduct co-design workshops with stakeholders - parents and teachers. The main aims of the workshops were to collect further insights, determine how stakeholders expect the system to function, create unique designs, and gain unique perspectives of how stakeholders perceive the conceptual model. We chose to conduct these co-design workshops with Primary School parents and teachers as our main stakeholders. From these workshops, we would be able to incorporate more of our stakeholder perspectives into the final prototype designs to better benefit the product and final end users, the children. <br>
+To gain further insights as to how different stakeholders and users expect to interact with _Wiser_, the team decided to conduct co-design workshops with stakeholders (including parents and teachers). The main aims of the workshops were to collect further insights, determine how stakeholders expect the system to function, create unique designs, and gain unique perspectives of how stakeholders perceive the conceptual model. We chose to conduct these co-design workshops with Primary School parents and teachers as the main stakeholders. From these workshops, we would be able to incorporate more of our stakeholder perspectives into the final prototype designs to better benefit the product and final end users, the children. <br>
+
 The main structure of our workshop was planned as follows: <br>
-1. First introduce the participant to the purpose of the workshop. What we are expecting from the participants and clarifying any concerns they might have before beginning the workshop. During this stage, it was also important to be transparent with the participant, this workshop is for a university design project and all results and designs from these workshops will be analysed and possibly implemented in the final prototype design of the system - there is a possibility that their ideas end up in the final design). At this stage, it was also vital to remind the participants that they are free to opt-out at any point or chose to not participate in certain aspects.
+1. First introduce the participant to the purpose of the workshop. What the team are expecting from the participants and clarifying any concerns they might have before beginning the workshop. During this stage, it was also important to be transparent with the participant, this workshop is for a university design project and all results and designs from these workshops will be analysed and possibly implemented in the final prototype design of the system - there is a possibility that their ideas end up in the final design). At this stage, it was also vital to remind the participants that they are free to opt-out at any point or chose to not participate in certain aspects.
 2. Explain the current conceptual model. The problem domain, the aims of the system etc.
 3. Brainstorm: What features would they expect from the system? (assistance is allowed if participants are struggling)
 4. Sketching: Based on those features brainstormed, how would the system look and function?
@@ -70,6 +82,7 @@ The main structure of our workshop was planned as follows: <br>
 6. Final Discussion/Evaluation: Discuss any issues, questions, or ideas.
 
 ### User discovery research and insights
+* 
 
 ***
 
@@ -88,11 +101,4 @@ Students can start from blank pages and create a new story without a pre-defined
 * Automatically saving to whiteboard 
 
 Social and mobile computing aspects need to be shown in the functional proof of concept. 
-
-***
-
-### Challenges 
-No server 
-
-
 
