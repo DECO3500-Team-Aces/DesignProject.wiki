@@ -23,8 +23,11 @@ As part of this sprint, individual features (or nodes) of the concept are build 
 ***
 
 ### Challenges 
-One of the main challenges encountered within this sprint was the 
+One of the main challenges encountered within this sprint was sticking to the timelines that were set at the beginning of the semester. As a result, the team ended up developing a high fidelity prototypes alongside the development of the functional prototype. In hindsight, the insights developed through testing the low fidelity prototype.
 
+Hi-fi prototypes take too long to build and change.
+
+One good alternative depending on the project timeline is low-fidelity prototyping. Lo-fi prototyping is the technique to build prototypes on paper and testing them on real users. Lo-fi prototyping works because it effectively educates designers to have a concern for usability and formative evaluation, and because it maximizes the number of times you get to refine your design before you must commit to code. Lo-fi prototyping helps you apply Fudd’s first law of creativity: “To get a good idea, get lots of ideas.”( Rettig, 1994)
 Building functional simulatenously with a high fidelity non-functional prototype
 
 ***
