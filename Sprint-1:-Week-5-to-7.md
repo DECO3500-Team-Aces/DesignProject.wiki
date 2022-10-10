@@ -2,6 +2,8 @@ During Sprint 1 (Week's 5-7), the team itself was formed. As part of developing 
 
 After deciding on the aim, the group then leveraged existing solutions and related work in the educational technology landscape and applied key learning to further propagate the concept. Overall, this iteration focus heavily on developing the foundation of the experience whereby the aim, people, resources and inspiration were detailed to form the basis of the experience itself which will be explored in the following iterations. 
 
+***
+
 ### Application to the framework
 Using the _Designing for Location Dependence framework_, the team was able to establish the initial requirements and define the concept in more detail by focusing on the people, site context and inspiration. The framework has helped guide the team towards further defining and refining the concept by taking into account the context of design (application of social and mobile computing patterns, issues and concepts), the physical locations it is built for and the facilitators, participants and other stakeholders involved in the conceptual design of Wiser. 
 
@@ -9,11 +11,15 @@ This has assisted in the guidance of user discovery and research and widened the
 
 ![image](https://user-images.githubusercontent.com/111937345/190002504-cdab5f8e-7bc3-4b60-aa1a-1ec100402870.png)
 
+***
+
 ### Insights from Research
 These are the following insights we gathered through research: 
 *  Learning to read is a crucial part of human development as it builds language, literacy, social-emotional skills and builds knowledge of things, people and places. It helps children create a huge inventory of mental images of life experiences that is fundamental to creativity and imagination (Hall & Moats, n.d.).
 * VocSyl software, is an open source visualisation system in JavaTM utilising the Processing API. Team Aces can leverage this software in Wiser to provide a visualisation that is based on the detection of syllables, pitch and volume. 
 * Research conducted highlighted that children learn and develop reading, listening and speaking skills from the ages of 4-8 years. Although, further research alluded to the fact that older children (aged between 6-12 years) have more sophicated levels of literacy and thus would engage further with the Wiser concept.
+
+***
 
 ### Refinement of concept
 **Inspiration** <br>
