@@ -1,6 +1,6 @@
-Welcome to Team Aces Wiki! 
+**What you will find in this wiki:** 
 
-Here's a little introduction to our team and what you will find in this Wiki. 
+Welcome to Team Aces Wiki! Here's a little introduction to our team and what you will find in this Wiki. 
 
 ## Meet the team
 
