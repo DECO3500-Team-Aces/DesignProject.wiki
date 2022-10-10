@@ -13,3 +13,8 @@ This timeline presented below represents the overall process flow of our project
 <img width="500" alt="Screen Shot 2022-09-12 at 7 16 54 pm" src="https://user-images.githubusercontent.com/111937345/189617601-866d30ab-fef0-4293-80aa-6d99723795f1.png"> <br/>
 
 <img width="506" alt="Screen Shot 2022-09-12 at 7 17 12 pm" src="https://user-images.githubusercontent.com/111937345/189617713-6c0b1d8c-d976-4aa4-815c-153d9f67988e.png"> <br/>
+
+## Challenges & Limitations
+One of the main challenges encountered within the project was sticking to the timelines that were set at the beginning of the semester. As a result, the team ended up developing a high fidelity prototype alongside the development of the functional prototype. In hindsight, the insights developed through testing the low fidelity prototype would have been sufficient to informing the technological development of the concept. In addition, changes and iterations of the high-fidelity prototype take too long to build given the short time frame for this project. Given that the team had more time, high fidelity prototypes would have been a vital element to the iterative design process which would have provided further insights into the practicality and feasibility of the concept. In saying this, the low fidelity prototypes worked effectivley because it provided insights into the usability concerns of the concept. 
+
+A limitation encountered throughout the design process 
