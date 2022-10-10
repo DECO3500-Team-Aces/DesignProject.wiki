@@ -22,11 +22,6 @@ As part of this sprint, individual features (or nodes) of the concept are build 
 
 ***
 
-### Challenges 
-One of the main challenges encountered within this sprint was sticking to the timelines that were set at the beginning of the semester. As a result, the team ended up developing a high fidelity prototype alongside the development of the functional prototype. In hindsight, the insights developed through testing the low fidelity prototype would have been sufficient to informing the technological development of the concept. In addition, changes and iterations of the high-fidelity prototype take too long to build given the short time frame for this project. Given that the team had more time, high fidelity prototypes would have been a vital element to the iterative design process which would have provided further insights into the practicality and feasibility of the concept. In saying this, the low fidelity prototypes worked effectivley because it provided insights into the usability concerns of the concept. 
-
-***
-
 ### Week-on-week plan + studio session
 During Studio in week 9, the team focused on further building the low fidelity prototype and constructed a plan for the mid-semester break for team members to follow. Due to the public holiday on Thursday 22nd September, the second studio session was void and as such the team attended regular weekly meetings to ensure all members were on track with their progress. 
 
