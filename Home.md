@@ -1,5 +1,5 @@
 **What you will find in this wiki:** <br>
-* Prototype
+* [Prototype](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Prototype)
 * [Poster and promotional materials](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Poster-and-Promotional-Materials)
 * [Concept summary](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Concept-Summary)
 * [Design process](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Design-Process-&-Framework)
