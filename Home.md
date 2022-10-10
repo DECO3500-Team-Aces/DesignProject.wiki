@@ -2,7 +2,7 @@
 * Prototype
 * Poster and promotional materials
 * Concept summary
-* Design Process
+* [Design Process](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Design-Process-&-Framework)
 * References
 
 <br>
