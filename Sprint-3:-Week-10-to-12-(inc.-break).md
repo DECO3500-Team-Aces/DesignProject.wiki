@@ -76,6 +76,9 @@ The main structure of our workshop was planned as follows: <br>
 5. Storyboarding: How would a student/teacher/parent interact with their design?
 6. Final Discussion/Evaluation: Discuss any issues, questions, or ideas.
 
+<img width="1291" alt="Screen Shot 2022-10-11 at 7 16 09 am" src="https://user-images.githubusercontent.com/111937345/194953508-7bcfd314-3a17-4153-a8b8-39e7f3a157de.png">
+
+
 ***
 
 ### User discovery research and insights
