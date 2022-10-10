@@ -3,7 +3,7 @@
 * Poster and promotional materials
 * [Concept summary](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Concept-Summary)
 * [Design process](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Design-Process-&-Framework)
-* References
+* [References](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/References)
 
 <br>
 <br>
