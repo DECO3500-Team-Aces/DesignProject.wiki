@@ -1,6 +1,13 @@
 **What you will find in this wiki:** <br>
+* Prototype
+* Poster and promotional materials
+* Concept summary
+* Design Process
+* References
 
-<br>Welcome to Team Aces Wiki! <br>
+<br>
+<br>
+Welcome to Team Aces Wiki! <br>
 
 Here's a little introduction to our team and what you will find in this Wiki. <br>
 
