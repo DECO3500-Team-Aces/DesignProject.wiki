@@ -1,8 +1,8 @@
-**What you will find in this wiki:** 
+**What you will find in this wiki:** <br>
 
-Welcome to Team Aces Wiki! <br>
+<br>Welcome to Team Aces Wiki! <br>
 
-Here's a little introduction to our team and what you will find in this Wiki. 
+Here's a little introduction to our team and what you will find in this Wiki. <br>
 
 ## Meet the team
 
