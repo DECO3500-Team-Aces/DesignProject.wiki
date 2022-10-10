@@ -1,8 +1,8 @@
 **What you will find in this wiki:** <br>
 * Prototype
 * Poster and promotional materials
-* Concept summary
-* [Design Process](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Design-Process-&-Framework)
+* [Concept summary](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Concept-Summary)
+* [Design process](https://github.com/DECO3500-Team-Aces/DesignProject/wiki/Design-Process-&-Framework)
 * References
 
 <br>
