@@ -76,13 +76,22 @@ The main structure of our workshop was planned as follows: <br>
 5. Storyboarding: How would a student/teacher/parent interact with their design?
 6. Final Discussion/Evaluation: Discuss any issues, questions, or ideas.
 
-<img width="1291" alt="Screen Shot 2022-10-11 at 7 16 09 am" src="https://user-images.githubusercontent.com/111937345/194953508-7bcfd314-3a17-4153-a8b8-39e7f3a157de.png">
+<img width="1291" alt="Screen Shot 2022-10-11 at 7 16 09 am" src="https://user-images.githubusercontent.com/111937345/194953508-7bcfd314-3a17-4153-a8b8-39e7f3a157de.png"> <br>
 
+<img width="1190" alt="Screen Shot 2022-10-12 at 5 55 52 am" src="https://user-images.githubusercontent.com/111937345/195186361-cc6477b1-bf17-4b8e-a2c9-ed65ceb22eed.png">
 
 ***
 
 ### User discovery research and insights
-* 
+See below insights drawn from the co-design workshops and additional research:
+* "Incorporate a 'mising words' sort of feature where the students have to recollect nouns, verbs, adjectives etc."
+* The most useful application for this digital tool would be to have "multiple libraries so that the teacher can have the ability to create specific libraries for reader groups, classes or individual tables". 
+* Having students work in groups or the ability for students to work in groups/pairs on a single panel or pair of sequential panels to increase the collaboration between students. 
+* Because of the nature of the activities involved in the concept, each student creates a story for their panel only and this results in no connection to the next panel. There needs to be some sort of way that students can complete their task and view the next page of the book and decide whether to create a connecting story. 
+* To be able to play the book back, students must record their audio in order to save their work. By ensuring they are recording the audio, the book can be played back for the class to hear. 
+* Misuse of technology - with any technology, you must consider scenarios in which technology can be misused. In this case, it would be benefitial to have the login name printed and displayed on the student's panel so that it deters misuse behaviours. Potential misuse can include recording inappropriate audio for the panel and drawing inappropriate or harmful images or language use for the book.
+* Each student will finish at their own pace and so it is not accurate to assume that students will finish their panel at the same time. Thus, more consideration is needed as to the user journey and flow after tasks are completed. Ideally, students will be prompted to engage in another subsquent task to make sure that students who finish their panel early do not distract other students. 
+* It would be useful to have functionality that allowed teachers to pause everyone's activity and gain attention to provide students with time updates (15 minutes left to finish your panels, 5 minutes left). And then also having the ability to push everyone's changes to the storybook so that student's don't forget to save their work. 
 
 ***
 
@@ -96,7 +105,8 @@ The main structure of our workshop was planned as follows: <br>
 ***
 
 ### Concept refinement
-Students can start from blank pages and create a new story without a pre-defined storyline. From the teacher's perspective, the teacher has control of the title, story. Students can only choose what pages they work on, and they will discuss the storyline in class before selecting their pages. Fromn the teacher login, they are able to see all the pages that are being worked on and updates of saved work would be on the tevaher page.<br>
+Although the team investigated the ability to create a new blank storyline without a prefined book, this was not conducive to collaboration and was determined to have the opposite effect and cause chaos and confusion on what tasks the students need to complete. In addition, feedback from the teaching team alluded to the fact that due to the nature of synchronous activity, 20 children starting a blank book at the same time would not make sense since each page build on each other, the storyline arc would be disroted and the book would not make sense when read together. <br> 
+
 
 * Automatically saving to whiteboard 
 
