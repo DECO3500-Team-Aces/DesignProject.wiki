@@ -1,5 +1,5 @@
 **Reference List**<br>
-_Anders, Y., Rossbach, H.-G., Weinert, S., Ebert, S., Kuger, S., Lehrl, S., &amp; von Maurice, J. (2012). Home and preschool learning environments and their relations to the development of early numeracy skills. Early Childhood Research Quarterly, 27(2), 231–244. https://doi.org/10.1016/j.ecresq.2011.08.003_
+_Anders, Y., Rossbach, H.-G., Weinert, S., Ebert, S., Kuger, S., Lehrl, S., &amp; von Maurice, J. (2012). Home and preschool learning environments and their relations to the development of early numeracy skills. Early Childhood Research Quarterly, 27(2), 231–244. https://doi.org/10.1016/j.ecresq.2011.08.003._
 
 _Australia's children, Early learning: reading to children - Australian Institute of Health and Welfare. Australian Institute of Health and Welfare. (2022). Retrieved 3 September 2022, from [https://www.aihw.gov.au/reports/children-youth/australias-children/contents/education/early-learning-reading-to-childreN](https://www.aihw.gov.au/reports/children-youth/australias-children/contents/education/early-learning-reading-to-childreN)._
 
@@ -33,4 +33,4 @@ _Reyes-Torres, A., Portalés-Raga, M., &amp; Torres-Mañá, C. (2022). The poten
 
 _What Age Should a Child Read Fluently. Readingeggs.com.au. (2022). Retrieved 3 September 2022, from [https://readingeggs.com.au/articles/2019/04/10/what-age-should-child-read-fluently/](https://readingeggs.com.au/articles/2019/04/10/what-age-should-child-read-fluently/)._
 
-_Yang, X., Yu, S., &amp; Sun, Z. (2012). The effect of collaborative annotation on Chinese reading level in primary schools in China. British Journal of Educational Technology, 44(1), 95–111. https://doi.org/10.1111/j.1467-8535.2011.01277.x_
+_Yang, X., Yu, S., &amp; Sun, Z. (2012). The effect of collaborative annotation on Chinese reading level in primary schools in China. British Journal of Educational Technology, 44(1), 95–111. https://doi.org/10.1111/j.1467-8535.2011.01277.x._
